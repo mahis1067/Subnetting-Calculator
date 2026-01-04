@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hosts</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Hosts Calculator</h1>
+
+    <form method="POST">
+        <input type="number" name="hosts" placeholder="Number of hosts" required>
+        <button type="submit" class="btn">Calculate</button>
+    </form>
+
+    {% if subnet_mask %}
+        <p class="result">Subnet Mask: {{ subnet_mask }}</p>
+    {% endif %}
+
+    <div class="buttons">
+        <a href="/" class="btn">Back Home</a>
+    </div>
+</div>
+
+</body>
+</html>
